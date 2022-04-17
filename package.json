@@ -30,5 +30,8 @@
     "d3-node": "^1.1.1",
     "puppeteer": "^5.5.0"
   },
-  "devDependencies": {}
+  "devDependencies": {},
+  "optionalDependencies": {
+    "radarchart-node": "github:quannh-netalik/radarchart-node#67f8f26a61b45e74a657f07e811359b976c16147"
+  }
 }
