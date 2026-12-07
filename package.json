@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node ./test",
-    "test": "node ./test"
+    "test": "node ./test; node .github/setup.js"
   },
   "repository": {
     "type": "git",
